@@ -2,12 +2,12 @@
 ![downloader preview](downloader.jpg)
 
 <p align="center">
-  <strong>Cinema Edition – Advanced Multi-Platform Downloader Framework</strong><br>
-  <em>"Every byte delivered. Every track tagged. Every moment captured." – Mr.X</em>
+  <strong>Cinema Edition â€“ Advanced Multi-Platform Downloader Framework</strong><br>
+  <em>"Every byte delivered. Every track tagged. Every moment captured." â€“ Mr.X</em>
 </p>
 
 ## Introduction
-Downloader is an all-in-one multi-platform downloader framework built for downloading **video, audio, and direct files** with a sleek neon cyberpunk interface. Powered by **yt-dlp**, **ffmpeg**, and **mutagen**, it supports YouTube, SoundCloud, and hundreds of other sites, plus a built-in **media converter** (video/audio/image). Includes smart neon progress rendering, ID3 auto-tagging with cover art, a parallel download queue, and a full settings manager. Runs smoothly on **Termux (Android)**, Linux, Windows, and macOS—**no root required**.
+Downloader is an all-in-one multi-platform downloader framework built for downloading **video, audio, and direct files** with a sleek neon cyberpunk interface. Powered by **yt-dlp**, **ffmpeg**, and **mutagen**, it supports YouTube, SoundCloud, and hundreds of other sites, plus a built-in **media converter** (video/audio/image). Includes smart neon progress rendering, ID3 auto-tagging with cover art, a parallel download queue, and a full settings manager. Runs smoothly on **Termux (Android)**, Linux, Windows, and macOSâ€”**no root required**.
 
 ## Installation
 ```bash
@@ -28,27 +28,27 @@ $ python3 downloader.py
 > **Note:** The Music Mode feature requires **ffmpeg** for audio extraction and ID3 tagging.
 
 ## Features
-- **Video Downloader** – Best quality or choose resolution (4K/1440p/1080p/720p/480p/360p).
-- **Audio Extractor** – MP3, M4A, FLAC, WAV, OPUS with customizable bitrate.
-- **Direct File Downloader** – Multi-threaded parallel chunk download for img/pdf/apk/zip.
-- **Music Mode** – YouTube to MP3 with automatic ID3 tags (artist/album/genre/year) + embedded cover art.
-- **Playlist / Channel Support** – Batch download entire playlists into local albums.
-- **Media Converter** – Convert video/audio/image via ffmpeg (mp4, mkv, webm, gif, mp3, wav, etc).
-- **Quick Image Convert** – JPG/PNG/WEBP/ICO/BMP/TIFF via Pillow with ffmpeg fallback.
-- **Quick Video to GIF** – Palette-based high-quality GIF generation.
-- **YouTube Search** – Search and download directly from inside the tool.
-- **Parallel Queue Manager** – Multi-URL download queue with configurable workers.
-- **Neon Progress Renderer** – Gradient bar, braille spinner, live speed / ETA / size.
-- **Themed Finishing Animation** – MERGING / ENCODING / TAGGING / PACKAGING / FINALIZING.
-- **Termux Optimized** – Full `/sdcard` folder picker and termux-notification support.
-- **Download History** – Persistent JSON history of the last 1000 downloads.
-- **Fully Configurable** – Folders, workers, threads, format, bitrate, proxy, cookies, and more.
+- **Video Downloader** â€“ Best quality or choose resolution (4K/1440p/1080p/720p/480p/360p).
+- **Audio Extractor** â€“ MP3, M4A, FLAC, WAV, OPUS with customizable bitrate.
+- **Direct File Downloader** â€“ Multi-threaded parallel chunk download for img/pdf/apk/zip.
+- **Music Mode** â€“ YouTube to MP3 with automatic ID3 tags (artist/album/genre/year) + embedded cover art.
+- **Playlist / Channel Support** â€“ Batch download entire playlists into local albums.
+- **Media Converter** â€“ Convert video/audio/image via ffmpeg (mp4, mkv, webm, gif, mp3, wav, etc).
+- **Quick Image Convert** â€“ JPG/PNG/WEBP/ICO/BMP/TIFF via Pillow with ffmpeg fallback.
+- **Quick Video to GIF** â€“ Palette-based high-quality GIF generation.
+- **YouTube Search** â€“ Search and download directly from inside the tool.
+- **Parallel Queue Manager** â€“ Multi-URL download queue with configurable workers.
+- **Neon Progress Renderer** â€“ Gradient bar, braille spinner, live speed / ETA / size.
+- **Themed Finishing Animation** â€“ MERGING / ENCODING / TAGGING / PACKAGING / FINALIZING.
+- **Termux Optimized** â€“ Full `/sdcard` folder picker and termux-notification support.
+- **Download History** â€“ Persistent JSON history of the last 1000 downloads.
+- **Fully Configurable** â€“ Folders, workers, threads, format, bitrate, proxy, cookies, and more.
 
 ## Modules Overview
 | #  | Module | Description |
 |----|--------|-------------|
-| 01 | Video – Best Quality | Download video in best available quality |
-| 02 | Video – Choose Resolution | Pick resolution (2160/1440/1080/720/480/360) |
+| 01 | Video â€“ Best Quality | Download video in best available quality |
+| 02 | Video â€“ Choose Resolution | Pick resolution (2160/1440/1080/720/480/360) |
 | 03 | Audio Only | Extract audio (MP3/M4A/FLAC/WAV/OPUS) |
 | 04 | Direct File | Multi-threaded download for img/pdf/apk/zip |
 | 05 | Auto-Detect | Auto-detect URL type (video/audio/file) |
@@ -72,17 +72,17 @@ $ python3 downloader.py
 ## Instructions
 1. **Install** dependencies using the commands above.
 2. **Run** `python3 downloader.py` and press `y` on the disclaimer.
-3. **Pick a module** – type a menu number (1–20) and press ENTER.
-4. **Enter the URL** – mandatory fields cannot be empty; pressing ENTER on empty returns to main menu.
-5. **Choose a folder** – the folder picker panel appears; press ENTER for default, `1-5` for preset, or type a full path.
-6. **Watch the live progress** – neon gradient bar with speed, ETA, and size.
-7. **View results** – check History (menu 11) or browse the folder with menu 13.
+3. **Pick a module** â€“ type a menu number (1â€“20) and press ENTER.
+4. **Enter the URL** â€“ mandatory fields cannot be empty; pressing ENTER on empty returns to main menu.
+5. **Choose a folder** â€“ the folder picker panel appears; press ENTER for default, `1-5` for preset, or type a full path.
+6. **Watch the live progress** â€“ neon gradient bar with speed, ETA, and size.
+7. **View results** â€“ check History (menu 11) or browse the folder with menu 13.
 
 ## Shortcuts
-- `help` — show module descriptions.
-- `guide` — show the full usage guide.
-- `Ctrl+C` — safe interrupt with farewell screen.
-- `0` — clean exit.
+- `help` â€” show module descriptions.
+- `guide` â€” show the full usage guide.
+- `Ctrl+C` â€” safe interrupt with farewell screen.
+- `0` â€” clean exit.
 
 ## Settings Menu
 | #  | Setting | Description |
@@ -111,18 +111,18 @@ This tool is intended for **personal and authorized use only**. Downloading copy
 
 ## CONNECT WITH ME :
 
-[![Website](https://img.shields.io/badge/WEBSITE-VISIT-red?style=for-the-badge&logo=blogger)](https://whomrx.pages.dev)
-[![Blog](https://img.shields.io/badge/BLOG-VISIT-red?style=for-the-badge&logo=blogger)](https://whomrxhackers.blogspot.com)
-[![Twitter](https://img.shields.io/badge/TWITTER-FOLLOW-red?style=for-the-badge&logo=x)](https://twitter.com/whomrx666)
-[![WhatsApp](https://img.shields.io/badge/WHATSAPP-CHATME-red?style=for-the-badge&logo=whatsapp)](https://wa.me/6285926601133?text=Halo%2C%20Mr.X)
-[![Facebook](https://img.shields.io/badge/FACEBOOK-LIKE-red?style=for-the-badge&logo=facebook)](https://www.facebook.com/whomrx.666)
-[![Telegram](https://img.shields.io/badge/TELEGRAM-CONNECT-red?style=for-the-badge&logo=telegram)](https://t.me/Whomr_X)
-[![Gmail](https://img.shields.io/badge/GMAIL-CONTACT-red?style=for-the-badge&logo=gmail)](mailto:whomrx666@gmail.com)
-[![TikTok](https://img.shields.io/badge/TIKTOK-FOLLOW-red?style=for-the-badge&logo=tiktok)](https://www.tiktok.com/@whomr.x)
-[![Bot](https://img.shields.io/badge/BOT-VISIT-red?style=for-the-badge&logo=probot)](https://whomrx-bot.pages.dev)
+[![Website](https://img.shields.io/badge/WEBSITE-VISIT-red?style=for-the-badge&logo=google-chrome)](https://whomrx.pages.dev)<br>
+[![Blog](https://img.shields.io/badge/BLOG-VISIT-red?style=for-the-badge&logo=blogger)](https://whomrxhackers.blogspot.com)<br>
+[![Twitter](https://img.shields.io/badge/TWITTER-FOLLOW-red?style=for-the-badge&logo=x)](https://twitter.com/whomrx666)<br>
+[![WhatsApp](https://img.shields.io/badge/WHATSAPP-CHATME-red?style=for-the-badge&logo=whatsapp)](https://wa.me/6285926601133?text=Halo%2C%20Mr.X)<br>
+[![Facebook](https://img.shields.io/badge/FACEBOOK-LIKE-red?style=for-the-badge&logo=facebook)](https://www.facebook.com/whomrx.666)<br>
+[![Telegram](https://img.shields.io/badge/TELEGRAM-CONNECT-red?style=for-the-badge&logo=telegram)](https://t.me/Whomr_X)<br>
+[![Gmail](https://img.shields.io/badge/GMAIL-CONTACT-red?style=for-the-badge&logo=gmail)](mailto:whomrx666@gmail.com)<br>
+[![TikTok](https://img.shields.io/badge/TIKTOK-FOLLOW-red?style=for-the-badge&logo=tiktok)](https://www.tiktok.com/@whomr.x)<br>
+[![Bot](https://img.shields.io/badge/BOT-VISIT-red?style=for-the-badge&logo=probot)](https://whomrx-bot.pages.dev)<br>
 [![Market](https://img.shields.io/badge/MARKET-VISIT-red?style=for-the-badge&logo=shopify)](https://whomrx-market.pages.dev)
 
-**If you want to donate, click on the button**
+**If you want to donate, click on the button**<br>
 <a href="https://saweria.co/whomrx"><img title="Donate" src="https://img.shields.io/badge/Donate-Downloader-yellow?style=for-the-badge&logo=github"></a>
 
 ---
